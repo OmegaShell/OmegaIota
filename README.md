@@ -2,6 +2,14 @@
   <img src="assets/omega-iota.svg" alt="OmegaIota logo" width="120" />
 </p>
 
+<!-- omega-product-overview -->
+# Ω.Ι — OmegaIota
+
+Identity and authentication based on SIWE and SIWx. Current baseline: source registry; product implementation remains pending.
+
+---
+<!-- end omega-product-overview -->
+
 # Ω.Ι — OmegaIota
 
 Identity & Authentication | OmegaShell
