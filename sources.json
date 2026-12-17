@@ -1,0 +1,54 @@
+{
+  "product": "OmegaIota",
+  "standards": [
+    "https://eips.ethereum.org/EIPS/eip-4361",
+    "https://standards.chainagnostic.org/CAIPs/caip-122"
+  ],
+  "sources": [
+    {
+      "name": "SIWE",
+      "upstream": "https://github.com/spruceid/siwe",
+      "fork": "https://github.com/OmegaShell/OmegaIota-SIWE",
+      "branch": "main",
+      "commit": "911f6f2c73ef24deac73fec2f6b84930721d2fb4",
+      "github_license": "Apache-2.0",
+      "status": "candidate"
+    },
+    {
+      "name": "SIWx",
+      "upstream": "https://github.com/LearnWeb3DAO/siwx",
+      "fork": "https://github.com/OmegaShell/OmegaIota-SIWx",
+      "branch": "main",
+      "commit": "c3c4e15b1b3bfad9f0c30b24be477cff9b31941a",
+      "github_license": "Apache-2.0",
+      "status": "candidate"
+    },
+    {
+      "name": "OIDC",
+      "upstream": "https://github.com/spruceid/siwe-oidc",
+      "fork": "https://github.com/OmegaShell/OmegaIota-OIDC",
+      "branch": "main",
+      "commit": "f153bd996a2f7eb0e72d1efec387c0fc40ed8a4a",
+      "github_license": "Apache-2.0",
+      "status": "candidate"
+    },
+    {
+      "name": "SIWE-Python",
+      "upstream": "https://github.com/spruceid/siwe-py",
+      "fork": "https://github.com/OmegaShell/OmegaIota-SIWE-Python",
+      "branch": "main",
+      "commit": "9741fcf4244df781fcfbbc7b7aa5ed0603ea164a",
+      "github_license": "Apache-2.0",
+      "status": "candidate"
+    },
+    {
+      "name": "SIWE-Go",
+      "upstream": "https://github.com/spruceid/siwe-go",
+      "fork": "https://github.com/OmegaShell/OmegaIota-SIWE-Go",
+      "branch": "main",
+      "commit": "4077f35c590b40d1bdaa9fcd03b5117850a49670",
+      "github_license": "Apache-2.0",
+      "status": "candidate"
+    }
+  ]
+}
