@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/omega-iota.svg" alt="OmegaIota logo" width="120" />
+</p>
+
 # Ω.Ι — OmegaIota
 
 Identity & Authentication | OmegaShell
