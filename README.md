@@ -5,7 +5,32 @@
 <!-- omega-product-overview -->
 # Ω.Ι — OmegaIota
 
-Identity and authentication based on SIWE and SIWx. Current baseline: source registry; product implementation remains pending.
+### Blockchain Identity & Authentication
+
+OmegaIota is the identity and authentication layer of OmegaShell, designed to connect cryptographic identities with applications, blockchain services and AI agents.
+
+## Capabilities & Development Goals
+
+- Wallet-based authentication
+- Sign-In with Ethereum and multi-chain identity
+- Cryptographic signature verification
+- Application authentication
+- Identity interoperability
+- Integration with access control and authorization services.
+
+## Ecosystem Integration
+
+OmegaIota is designed to provide shared identity services across the Omega ecosystem.
+
+## Current Status
+
+Source collection, standards evaluation and architecture development.
+
+## Origin & License
+
+Based on evaluation of SIWE, SIWx, OIDC and related open-source authentication implementations.
+
+[OmegaShell ecosystem](https://github.com/OmegaShell)
 
 ---
 <!-- end omega-product-overview -->
