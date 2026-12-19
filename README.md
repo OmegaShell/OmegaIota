@@ -3,9 +3,8 @@
 </p>
 
 <!-- omega-product-overview -->
-# Ω.Ι — OmegaIota
-
-### Blockchain Identity & Authentication
+<h1 align="center">Ω.Ι — OmegaIota</h1>
+<p align="center"><strong>Blockchain Identity &amp; Authentication</strong></p>
 
 OmegaIota is the identity and authentication layer of OmegaShell, designed to connect cryptographic identities with applications, blockchain services and AI agents.
 
@@ -32,12 +31,10 @@ Based on evaluation of SIWE, SIWx, OIDC and related open-source authentication i
 
 [OmegaShell ecosystem](https://github.com/OmegaShell)
 
----
+
 <!-- end omega-product-overview -->
 
-# Ω.Ι — OmegaIota
-
-Identity & Authentication | OmegaShell
+## Implementation notes
 
 Independent product repository. Source-collection baseline; not a released authentication service.
 
