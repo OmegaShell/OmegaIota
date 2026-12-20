@@ -8,27 +8,23 @@
 
 OmegaIota is the shared customer identity and profile service, connecting user accounts, verified wallet associations and authorization to Omega products.
 
-<!-- omega-readiness-v1 -->
+<!-- omega-maturity-v2 -->
 
 ## Development at a glance
 
-**Selected identity architecture** · ■■□□□ **2/5** · updated 2026-12-21
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-2.svg" width="156" alt="Development — 2/6"/> **Development · 2/6** — Identity engine integration
 
-Keycloak and OpenFGA selected; seven identity sources pinned. Synthetic access tests exist, but real identity services are not integrated.
+Keycloak and OpenFGA selected; real identity service and profile application not yet integrated.
 
 **Source strategy:** [Pinned source collection](https://github.com/OmegaShell/OmegaIota/tree/source-collection/sources). SIWE family is a later identity capability; Craft references are shared, not duplicate forks. [OmegaIota-Keycloak](https://github.com/OmegaShell/OmegaIota-Keycloak) · [OmegaIota-OpenFGA](https://github.com/OmegaShell/OmegaIota-OpenFGA) · [OmegaIota-SIWE](https://github.com/OmegaShell/OmegaIota-SIWE) · [OmegaIota-SIWx](https://github.com/OmegaShell/OmegaIota-SIWx) · [OmegaIota-OIDC](https://github.com/OmegaShell/OmegaIota-OIDC) · [OmegaIota-SIWE-Python](https://github.com/OmegaShell/OmegaIota-SIWE-Python) · [OmegaIota-SIWE-Go](https://github.com/OmegaShell/OmegaIota-SIWE-Go) · [OmegaDelta-CollabCraft](https://github.com/OmegaShell/OmegaDelta-CollabCraft) · [Omega-Gateway](https://github.com/OmegaShell/Omega-Gateway)
 
-**Next release gate:** Implement Google and administrator-provisioned sign-in, persistent profiles and verified wallet association; test authorization.
+**Next step:** Implement Google and administrator-provisioned sign-in, persistent profiles and verified wallet association; test authorization.
 
-<details><summary>How to read readiness</summary>
+**Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
 
-R&D publication on rpcnode.ir is independent of commercial deployment approval.
-
-</details>
-
-<!-- end omega-readiness-v1 -->
+<!-- end omega-maturity-v2 -->
 
 ## Capabilities & Development Goals
 
