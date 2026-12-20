@@ -1,0 +1,27 @@
+[submodule "sources/SIWE"]
+	path = sources/SIWE
+	url = https://github.com/OmegaShell/OmegaIota-SIWE.git
+
+[submodule "sources/SIWx"]
+	path = sources/SIWx
+	url = https://github.com/OmegaShell/OmegaIota-SIWx.git
+
+[submodule "sources/OIDC"]
+	path = sources/OIDC
+	url = https://github.com/OmegaShell/OmegaIota-OIDC.git
+
+[submodule "sources/SIWE-Python"]
+	path = sources/SIWE-Python
+	url = https://github.com/OmegaShell/OmegaIota-SIWE-Python.git
+
+[submodule "sources/SIWE-Go"]
+	path = sources/SIWE-Go
+	url = https://github.com/OmegaShell/OmegaIota-SIWE-Go.git
+
+[submodule "sources/Keycloak"]
+	path = sources/Keycloak
+	url = https://github.com/OmegaShell/OmegaIota-Keycloak.git
+
+[submodule "sources/OpenFGA"]
+	path = sources/OpenFGA
+	url = https://github.com/OmegaShell/OmegaIota-OpenFGA.git
