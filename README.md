@@ -4,9 +4,31 @@
 
 <!-- omega-product-overview -->
 <h1 align="center">Ω.Ι — OmegaIota</h1>
-<p align="center"><strong>Blockchain Identity &amp; Authentication</strong></p>
+<p align="center"><strong>Identity Profile</strong></p>
 
-OmegaIota is the identity and authentication layer of OmegaShell, designed to connect cryptographic identities with applications, blockchain services and AI agents.
+OmegaIota is the shared customer identity and profile service, connecting user accounts, verified wallet associations and authorization to Omega products.
+
+<!-- omega-readiness-v1 -->
+
+## Development at a glance
+
+**Selected identity architecture** · ■■□□□ **2/5** · updated 2026-12-21
+
+Keycloak and OpenFGA selected; seven identity sources pinned. Synthetic access tests exist, but real identity services are not integrated.
+
+**Source strategy:** [Pinned source collection](https://github.com/OmegaShell/OmegaIota/tree/source-collection/sources). SIWE family is a later identity capability; Craft references are shared, not duplicate forks. [OmegaIota-Keycloak](https://github.com/OmegaShell/OmegaIota-Keycloak) · [OmegaIota-OpenFGA](https://github.com/OmegaShell/OmegaIota-OpenFGA) · [OmegaIota-SIWE](https://github.com/OmegaShell/OmegaIota-SIWE) · [OmegaIota-SIWx](https://github.com/OmegaShell/OmegaIota-SIWx) · [OmegaIota-OIDC](https://github.com/OmegaShell/OmegaIota-OIDC) · [OmegaIota-SIWE-Python](https://github.com/OmegaShell/OmegaIota-SIWE-Python) · [OmegaIota-SIWE-Go](https://github.com/OmegaShell/OmegaIota-SIWE-Go) · [OmegaDelta-CollabCraft](https://github.com/OmegaShell/OmegaDelta-CollabCraft) · [Omega-Gateway](https://github.com/OmegaShell/Omega-Gateway)
+
+**Next release gate:** Implement Google and administrator-provisioned sign-in, persistent profiles and verified wallet association; test authorization.
+
+<details><summary>How to read readiness</summary>
+
+Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+
+R&D publication on rpcnode.ir is independent of commercial deployment approval.
+
+</details>
+
+<!-- end omega-readiness-v1 -->
 
 ## Capabilities & Development Goals
 
@@ -23,11 +45,11 @@ OmegaIota is designed to provide shared identity services across the Omega ecosy
 
 ## Current Status
 
-Source collection, standards evaluation and architecture development.
+Keycloak and OpenFGA selected; real service integration is pending.
 
 ## Origin & License
 
-Based on evaluation of SIWE, SIWx, OIDC and related open-source authentication implementations.
+Keycloak and OpenFGA are selected for initial identity and authorization; SIWE and SIWx are preserved for later capabilities.
 
 [OmegaShell ecosystem](https://github.com/OmegaShell)
 
