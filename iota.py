@@ -16,7 +16,7 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def _post(url, data, auth, content_type):
-    if urlsplit(url).scheme != "https":
+    if urlsplit(url).scheme != "https" and not (env.get("OMEGA_LOOPBACK") == "1" and url.startswith(("http://127.0.0.1:18501/", "http://127.0.0.1:18502/"))):
         raise ValueError("HTTPS required")
     req = Request(url, data=data, headers={
         "Content-Type": content_type, "Authorization": auth,
@@ -95,3 +95,22 @@ def allowed(user, kind, name):
                      "application/json").get("allowed") is True
     except (KeyError, ValueError, TypeError, HTTPException, OSError, AttributeError):
         return False
+
+
+def password_login(username, password):
+    """Lab only. Never forward credentials to the chat process."""
+    if env.get('OMEGA_LOOPBACK') != '1':
+        raise PermissionError()
+    endpoint = env['IOTA_ISSUER'] + '/protocol/openid-connect/token'
+    auth = base64.b64encode((env['IOTA_CLIENT']+':'+env['IOTA_SECRET']).encode()).decode()
+    form = urlencode(dict(grant_type='password', username=username,
+                          password=password, scope='openid')).encode()
+    return _post(endpoint, form, 'Basic '+auth, 'application/x-www-form-urlencoded')
+
+
+def end_session(refresh):
+    endpoint = env['IOTA_ISSUER'] + '/protocol/openid-connect/logout'
+    form = urlencode(dict(client_id=env['IOTA_CLIENT'], client_secret=env['IOTA_SECRET'],
+                          refresh_token=refresh)).encode()
+    with build_opener(NoRedirect).open(Request(endpoint, data=form), timeout=5):
+        pass

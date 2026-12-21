@@ -39,3 +39,9 @@ Grant product:admin separately. No wildcard grants. Tool grants must also be
 enforced by an isolated engine before enabling any tool. Manage memberships
 via the administrative API only. After testing, revoke test tuples, invalidate
 test sessions and remove test clients. Do not overwrite an existing model.
+
+## Live lab update
+
+The protected preview uses Keycloak 26.4.7 dev mode with a persistent isolated realm and OpenFGA 1.10.1 with SQLite and a preshared key. OmegaIota-Keycloak and OmegaIota-OpenFGA are source references. Images are upstream releases. Introspection and higher-consistency tuple checks are live. Local HTTP requires OMEGA_LOOPBACK=1 and the specific 127.0.0.1 ports 18501 and 18502. Browser traffic is HTTPS.
+
+For a fresh deployment only, run lab/realm.py outside the repo with umask 077 and OMEGA_TEST_USERS containing a JSON username/password mapping. Mount the generated realm for initial import only. Configure OpenFGA with the generated private key and disable playground. Run lab/policies.py in the same private directory to create a new store and grants. Do not rerun on the live lab. Keep the resulting environment and subjects mapping private. The isolated direct grant flow is for test accounts. Use code flow with PKCE before public identity rollout. Profile preferences live in Gateway, not the realm. Wallet association is unverified metadata.
