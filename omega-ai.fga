@@ -1,0 +1,16 @@
+model
+  schema 1.1
+
+type user
+
+type product
+  relations
+    define can_use: [user]
+
+type model
+  relations
+    define can_use: [user]
+
+type tool
+  relations
+    define can_use: [user]
