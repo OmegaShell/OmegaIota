@@ -74,3 +74,7 @@ Independent product repository. Source-collection baseline; not a released authe
 | SIWE-Go | [spruceid/siwe-go](https://github.com/spruceid/siwe-go) | [OmegaIota-SIWE-Go](https://github.com/OmegaShell/OmegaIota-SIWE-Go) |
 
 See [sources.json](sources.json) for verified fork provenance and pinned commits. No runtime or implementation language has been selected. No product-specific executable implementation is claimed.
+
+## Phase 03 prototype
+
+See [resource server setup](docs/phase03.md) for the Python adapter added after the source collection baseline.

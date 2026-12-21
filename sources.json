@@ -12,7 +12,8 @@
       "branch": "main",
       "commit": "911f6f2c73ef24deac73fec2f6b84930721d2fb4",
       "github_license": "Apache-2.0",
-      "status": "candidate"
+      "status": "candidate",
+      "path": "sources/SIWE"
     },
     {
       "name": "SIWx",
@@ -21,7 +22,8 @@
       "branch": "main",
       "commit": "c3c4e15b1b3bfad9f0c30b24be477cff9b31941a",
       "github_license": "Apache-2.0",
-      "status": "candidate"
+      "status": "candidate",
+      "path": "sources/SIWx"
     },
     {
       "name": "OIDC",
@@ -30,7 +32,8 @@
       "branch": "main",
       "commit": "f153bd996a2f7eb0e72d1efec387c0fc40ed8a4a",
       "github_license": "Apache-2.0",
-      "status": "candidate"
+      "status": "candidate",
+      "path": "sources/OIDC"
     },
     {
       "name": "SIWE-Python",
@@ -39,7 +42,8 @@
       "branch": "main",
       "commit": "9741fcf4244df781fcfbbc7b7aa5ed0603ea164a",
       "github_license": "Apache-2.0",
-      "status": "candidate"
+      "status": "candidate",
+      "path": "sources/SIWE-Python"
     },
     {
       "name": "SIWE-Go",
@@ -48,7 +52,28 @@
       "branch": "main",
       "commit": "4077f35c590b40d1bdaa9fcd03b5117850a49670",
       "github_license": "Apache-2.0",
-      "status": "candidate"
+      "status": "candidate",
+      "path": "sources/SIWE-Go"
+    },
+    {
+      "name": "Keycloak",
+      "upstream": "https://github.com/keycloak/keycloak",
+      "fork": "https://github.com/OmegaShell/OmegaIota-Keycloak",
+      "branch": "main",
+      "commit": "dcb5aa68085ecb153a4b5fd257ceade14bf21c26",
+      "github_license": "Apache-2.0",
+      "status": "candidate",
+      "path": "sources/Keycloak"
+    },
+    {
+      "name": "OpenFGA",
+      "upstream": "https://github.com/openfga/openfga",
+      "fork": "https://github.com/OmegaShell/OmegaIota-OpenFGA",
+      "branch": "main",
+      "commit": "aba82634ceb31e8bde33b9a07c4f176b37290e7d",
+      "github_license": "Apache-2.0",
+      "status": "candidate",
+      "path": "sources/OpenFGA"
     }
   ]
 }
